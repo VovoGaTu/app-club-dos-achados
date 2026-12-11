@@ -1,0 +1,38 @@
+{
+  "background_color": "#0a1e42",
+  "categories": [
+    "shopping",
+    "lifestyle"
+  ],
+  "description": "Achadinhos, ofertas e descobertas da Shopee e do Mercado Livre, direto do blog do Club dos Achados.",
+  "dir": "ltr",
+  "display": "standalone",
+  "id": "./index.html",
+  "lang": "pt-BR",
+  "name": "Club dos Achados",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Club dos Achados",
+  "start_url": "./index.html",
+  "theme_color": "#0a1e42",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icon-maskable-512.png",
+      "type": "image/png"
+    }
+  ]
+}
